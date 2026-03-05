@@ -1,0 +1,8 @@
+# Installation de FastAPI 
+pip install "fastapi[standard]"
+
+# Lancez le serveur 
+#La commande fastapi dev lit votre fichier main.py, détecte l'application FastAPI qu'il contient et lance un serveur avec Uvicorn. #Par défaut, fastapi dev démarre avec le rechargement automatique activé pour le développement local.
+
+fastapi dev main.py
+
